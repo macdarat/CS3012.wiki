@@ -1,6 +1,7 @@
 ---
-#Welcome to the CS3012 wiki!
+Welcome to the CS3012 wiki!
 ---
+
 ### Assignments
 Assignment 1 is to implement the function `lowest_common_ancestor`
 
